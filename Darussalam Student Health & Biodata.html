@@ -1,0 +1,2353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Darussalam Student Health &amp; Biodata</title>
+    <style>
+        /* =================================================================
+           100% SELF-CONTAINED MOBILE-FIRST STYLES (ZERO EXTERNAL CDNS)
+           ================================================================= */
+        :root {
+            --bg-page: #f1f5f9;
+            --bg-card: #ffffff;
+            --bg-subtle: #f8fafc;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --border-color: #cbd5e1;
+            --border-light: #e2e8f0;
+            --brand: #1d4ed8;
+            --brand-hover: #1e40af;
+            --brand-light: #eff6ff;
+            --emerald: #059669;
+            --emerald-dark: #047857;
+            --emerald-light: #ecfdf5;
+            --rose: #e11d48;
+            --rose-light: #fff1f2;
+            --amber: #d97706;
+            --amber-light: #fffbeb;
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+            --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+            --shadow-lg: 0 16px 36px rgba(15, 23, 42, 0.22);
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 20px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            background-color: var(--bg-page) !important;
+            color: var(--text-primary) !important;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            min-height: 100vh;
+            width: 100%;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* =================================================================
+           STICKY HEADER
+           ================================================================= */
+        .app-header {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-light);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-inner {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+            flex: 1;
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 3px 8px rgba(37, 99, 235, 0.28);
+        }
+
+        .brand-title {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: var(--text-primary);
+            line-height: 1.2;
+            word-break: break-word;
+        }
+
+        .brand-subtitle {
+            font-size: 11px;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-top: 1px;
+        }
+
+        /* Top Navigation Tabs */
+        .nav-tabs {
+            display: flex;
+            align-items: center;
+            background: #e2e8f0;
+            padding: 4px;
+            border-radius: 12px;
+            flex-shrink: 0;
+        }
+
+        .nav-btn {
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-size: 12.5px;
+            font-weight: 700;
+            padding: 7px 11px;
+            border-radius: 9px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.16s ease;
+            white-space: nowrap;
+        }
+
+        .nav-btn.active {
+            background: #ffffff;
+            color: var(--brand);
+            box-shadow: 0 1px 4px rgba(15, 23, 42, 0.12);
+        }
+
+        .count-pill {
+            background: #cbd5e1;
+            color: #0f172a;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 1px 6px;
+            border-radius: 999px;
+        }
+
+        /* =================================================================
+           LAYOUT CONTAINERS
+           ================================================================= */
+        .main-container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 18px 14px 56px;
+        }
+
+        .form-container {
+            max-width: 540px;
+            margin: 0 auto;
+        }
+
+        /* =================================================================
+           FORM CARD & BANNER
+           ================================================================= */
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            overflow: hidden;
+        }
+
+        .card-banner {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #2563eb 100%);
+            color: #ffffff;
+            padding: 22px 20px;
+        }
+
+        .card-banner h1 {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            line-height: 1.25;
+            margin-bottom: 5px;
+        }
+
+        .card-banner p {
+            font-size: 13px;
+            color: #dbeafe;
+            line-height: 1.45;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        /* =================================================================
+           FORM CONTROLS
+           ================================================================= */
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .req {
+            color: var(--rose);
+        }
+
+        .input-control, .select-control {
+            width: 100%;
+            height: 48px;
+            padding: 0 14px;
+            font-size: 16px; /* Prevents iOS auto-zoom */
+            font-weight: 600;
+            color: var(--text-primary);
+            background-color: var(--bg-subtle);
+            border: 1.5px solid var(--border-color);
+            border-radius: var(--radius-md);
+            outline: none;
+            transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .input-control:focus, .select-control:focus {
+            background-color: #ffffff;
+            border-color: var(--brand);
+            box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+        }
+
+        .input-control::placeholder {
+            color: #94a3b8;
+            font-weight: 400;
+        }
+
+        .input-control.invalid, .select-control.invalid {
+            border-color: var(--rose);
+            background-color: #fffafb;
+        }
+
+        .select-wrap {
+            position: relative;
+        }
+
+        .select-control {
+            appearance: none;
+            -webkit-appearance: none;
+            padding-right: 40px;
+            cursor: pointer;
+        }
+
+        .select-arrow {
+            position: absolute;
+            right: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            pointer-events: none;
+            color: var(--text-muted);
+            display: flex;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        @media (max-width: 460px) {
+            .grid-2.stack-mobile {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Live Age Display Box */
+        .age-box {
+            height: 48px;
+            padding: 0 14px;
+            border-radius: var(--radius-md);
+            background: var(--brand-light);
+            border: 1.5px solid #bfdbfe;
+            color: #1e3a8a;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-weight: 800;
+            font-size: 15px;
+        }
+
+        .age-tag {
+            font-size: 10.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--brand);
+            background: #ffffff;
+            padding: 2px 8px;
+            border-radius: 999px;
+            border: 1px solid #bfdbfe;
+        }
+
+        .helper-text {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 5px;
+        }
+
+        .error-text {
+            font-size: 12.5px;
+            color: var(--rose);
+            font-weight: 700;
+            margin-top: 5px;
+        }
+
+        /* Smart CM-to-M Helper */
+        .cm-helper-banner {
+            margin-bottom: 16px;
+            padding: 10px 12px;
+            border-radius: var(--radius-md);
+            background: var(--amber-light);
+            border: 1.5px solid #fcd34d;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 13px;
+            color: #92400e;
+            font-weight: 700;
+        }
+
+        .btn-convert {
+            border: none;
+            background: var(--amber);
+            color: #ffffff;
+            font-size: 12.5px;
+            font-weight: 800;
+            padding: 7px 12px;
+            border-radius: 9px;
+            cursor: pointer;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        /* Live BMI Badge */
+        .bmi-preview {
+            margin-bottom: 18px;
+            padding: 12px 14px;
+            border-radius: var(--radius-md);
+            background: var(--emerald-light);
+            border: 1.5px solid #a7f3d0;
+            color: #065f46;
+            font-size: 13.5px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .bmi-cat-pill {
+            font-size: 11px;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: #ffffff;
+            border: 1px solid #6ee7b7;
+            color: #047857;
+        }
+
+        /* =================================================================
+           BUTTONS
+           ================================================================= */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: none;
+            border-radius: var(--radius-md);
+            font-size: 15px;
+            font-weight: 700;
+            padding: 13px 18px;
+            cursor: pointer;
+            transition: transform 0.1s ease, background-color 0.15s ease, opacity 0.15s ease;
+            user-select: none;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+        }
+
+        .btn-primary {
+            width: 100%;
+            background: var(--brand);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: var(--brand-hover);
+        }
+
+        .btn-sm {
+            padding: 8px 12px;
+            font-size: 12.5px;
+            border-radius: 10px;
+        }
+
+        .btn-slate {
+            background: #e2e8f0;
+            color: #0f172a;
+        }
+
+        .btn-emerald {
+            background: var(--emerald);
+            color: #ffffff;
+        }
+
+        .btn-blue {
+            background: var(--brand);
+            color: #ffffff;
+        }
+
+        .btn-rose {
+            background: var(--rose);
+            color: #ffffff;
+        }
+
+        .btn-rose-soft {
+            background: var(--rose-light);
+            color: var(--rose);
+            border: 1px solid #fecdd3;
+        }
+
+        /* =================================================================
+           RECEIPT / CONFIRMATION VIEW
+           ================================================================= */
+        .success-box {
+            padding: 28px 20px;
+            text-align: center;
+        }
+
+        .success-circle {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: var(--emerald-light);
+            color: var(--emerald);
+            border: 2px solid #a7f3d0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 14px;
+        }
+
+        .replaced-notice {
+            margin: 12px auto 0;
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: var(--amber-light);
+            border: 1px solid #fcd34d;
+            color: #92400e;
+            font-size: 12.5px;
+            font-weight: 700;
+        }
+
+        .summary-receipt {
+            margin: 18px auto;
+            padding: 14px;
+            border-radius: 14px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-light);
+            text-align: left;
+            font-size: 13.5px;
+        }
+
+        .receipt-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 7px 0;
+            border-bottom: 1px dashed #cbd5e1;
+        }
+
+        .receipt-row:last-child {
+            border-bottom: none;
+        }
+
+        .receipt-key {
+            color: var(--text-muted);
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .receipt-val {
+            color: var(--text-primary);
+            font-weight: 800;
+            text-align: right;
+            word-break: break-word;
+        }
+
+        /* =================================================================
+           DATA BANK (ADMIN VIEW)
+           ================================================================= */
+        .admin-top-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-xl);
+            padding: 18px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 18px;
+        }
+
+        .admin-header-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .admin-badges {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin-top: 4px;
+        }
+
+        .pill-badge {
+            font-size: 11px;
+            font-weight: 700;
+            padding: 3px 9px;
+            border-radius: 999px;
+        }
+
+        .pill-green {
+            background: var(--emerald-light);
+            color: var(--emerald-dark);
+            border: 1px solid #a7f3d0;
+        }
+
+        .pill-blue {
+            background: var(--brand-light);
+            color: var(--brand-hover);
+            border: 1px solid #bfdbfe;
+        }
+
+        .action-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        /* Stats Grid for Total + B1..B6 */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 8px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-light);
+        }
+
+        @media (max-width: 720px) {
+            .stats-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (max-width: 400px) {
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .stat-box {
+            border-radius: 12px;
+            padding: 10px 6px;
+            text-align: center;
+            border: 1px solid var(--border-light);
+            background: var(--bg-subtle);
+            cursor: pointer;
+            transition: border-color 0.15s ease;
+        }
+
+        .stat-box:hover {
+            border-color: var(--brand);
+        }
+
+        .stat-box.total {
+            background: #0f172a;
+            color: #ffffff;
+            border-color: #0f172a;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            opacity: 0.85;
+        }
+
+        .stat-num {
+            font-size: 20px;
+            font-weight: 800;
+            margin-top: 2px;
+        }
+
+        /* Filter Pills & Search Bar */
+        .filter-search-row {
+            margin-top: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .filter-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .filter-btn {
+            border: 1px solid var(--border-light);
+            background: var(--bg-subtle);
+            color: var(--text-secondary);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 6px 11px;
+            border-radius: 9px;
+            cursor: pointer;
+        }
+
+        .filter-btn.active {
+            background: #0f172a;
+            color: #ffffff;
+            border-color: #0f172a;
+        }
+
+        .search-input {
+            height: 40px;
+            padding: 0 12px;
+            border-radius: 10px;
+            border: 1.5px solid var(--border-color);
+            font-size: 15px;
+            min-width: 230px;
+            background: #ffffff;
+            color: var(--text-primary);
+        }
+
+        @media (max-width: 600px) {
+            .search-input {
+                width: 100%;
+            }
+        }
+
+        /* Class Sections (B1 - B6) */
+        .class-section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+
+        .class-section-head {
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border-light);
+            background: #f8fafc;
+        }
+
+        .class-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .class-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--brand);
+        }
+
+        .class-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--text-primary);
+        }
+
+        .class-count-badge {
+            font-size: 11.5px;
+            font-weight: 700;
+            padding: 2px 9px;
+            border-radius: 999px;
+            background: var(--brand-light);
+            color: var(--brand-hover);
+            border: 1px solid #bfdbfe;
+        }
+
+        .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 13.5px;
+        }
+
+        th {
+            background: #f8fafc;
+            color: var(--text-muted);
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--border-light);
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 11px 14px;
+            border-bottom: 1px solid #f1f5f9;
+            color: var(--text-primary);
+            white-space: nowrap;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .blood-tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 7px;
+            font-weight: 800;
+            font-size: 12px;
+            background: var(--rose-light);
+            color: var(--rose);
+            border: 1px solid #fecdd3;
+        }
+
+        .blood-tag.unknown {
+            background: #f1f5f9;
+            color: var(--text-secondary);
+            border-color: #cbd5e1;
+            font-weight: 600;
+        }
+
+        .row-actions {
+            display: inline-flex;
+            gap: 6px;
+        }
+
+        .icon-btn {
+            border: 1px solid var(--border-light);
+            background: #ffffff;
+            color: var(--text-secondary);
+            padding: 7px 11px;
+            border-radius: 8px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .icon-btn.edit:hover, .icon-btn.edit:active {
+            border-color: #93c5fd;
+            color: var(--brand);
+            background: var(--brand-light);
+        }
+
+        .icon-btn.del:hover, .icon-btn.del:active {
+            border-color: #fda4af;
+            color: var(--rose);
+            background: var(--rose-light);
+        }
+
+        .empty-section {
+            padding: 22px 16px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* =================================================================
+           MODALS & TOAST
+           ================================================================= */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: rgba(15, 23, 42, 0.65);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            overflow-y: auto;
+        }
+
+        .modal-card {
+            background: #ffffff;
+            border-radius: var(--radius-xl);
+            max-width: 440px;
+            width: 100%;
+            padding: 22px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-light);
+            max-height: 92vh;
+            overflow-y: auto;
+        }
+
+        .modal-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .modal-desc {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .modal-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .pw-input-wrap {
+            position: relative;
+        }
+
+        .pw-toggle-btn {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: #e2e8f0;
+            color: #334155;
+            font-size: 11.5px;
+            font-weight: 700;
+            padding: 5px 9px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .fallback-textarea {
+            width: 100%;
+            min-height: 150px;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1.5px solid var(--border-color);
+            font-family: monospace;
+            font-size: 12px;
+            color: var(--text-primary);
+            background: var(--bg-subtle);
+            resize: vertical;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 22px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 60;
+            background: #0f172a;
+            color: #ffffff;
+            font-size: 13.5px;
+            font-weight: 700;
+            padding: 11px 18px;
+            border-radius: 999px;
+            box-shadow: var(--shadow-lg);
+            max-width: 92vw;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =================================================================
+         STICKY HEADER BAR
+         ================================================================= -->
+    <header class="app-header">
+        <div class="header-inner">
+            <div class="brand-wrap">
+                <div class="brand-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                    </svg>
+                </div>
+                <div style="min-width:0;">
+                    <div class="brand-title">Darussalam Student Health &amp; Biodata</div>
+                    <div class="brand-subtitle">College Health &amp; Biodata Portal</div>
+                </div>
+            </div>
+
+            <nav class="nav-tabs" aria-label="Portal Navigation">
+                <button type="button" id="tab-form-btn" class="nav-btn active">
+                    Entry Form
+                </button>
+                <button type="button" id="tab-admin-btn" class="nav-btn">
+                    <span id="lock-badge-symbol">🔒</span>
+                    <span>Data Bank</span>
+                    <span id="header-total-badge" class="count-pill hidden">0</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =================================================================
+         MAIN CONTENT AREA
+         ================================================================= -->
+    <main class="main-container">
+
+        <!-- =============================================================
+             VIEW 1: STUDENT DATA ENTRY FORM (LANDING PAGE)
+             ============================================================= -->
+        <section id="view-form" class="form-container">
+            <div class="card">
+                <div class="card-banner">
+                    <h1>Darussalam Student Health &amp; Biodata</h1>
+                    <p>Please fill in your details accurately and tap Submit.</p>
+                </div>
+
+                <!-- Student Entry Form -->
+                <form id="student-entry-form" class="card-body" novalidate>
+
+                    <!-- 1. CLASS (B1 - B6) -->
+                    <div class="form-group">
+                        <label for="field-class" class="form-label">
+                            1. Class <span class="req">*</span>
+                        </label>
+                        <div class="select-wrap">
+                            <select id="field-class" class="select-control" required>
+                                <option value="" disabled selected>-- Select Your Class --</option>
+                                <option value="B1">B1</option>
+                                <option value="B2">B2</option>
+                                <option value="B3">B3</option>
+                                <option value="B4">B4</option>
+                                <option value="B5">B5</option>
+                                <option value="B6">B6</option>
+                            </select>
+                            <span class="select-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </div>
+                        <div id="err-class" class="error-text hidden">Please select your class (B1 – B6).</div>
+                    </div>
+
+                    <!-- 2. NAME OF STUDENT -->
+                    <div class="form-group">
+                        <label for="field-name" class="form-label">
+                            2. Name of Student <span class="req">*</span>
+                        </label>
+                        <input type="text" id="field-name" autocomplete="name" placeholder="Enter your full name" class="input-control" required>
+                        <div id="err-name" class="error-text hidden">Please enter the student's full name.</div>
+                    </div>
+
+                    <!-- 3. CIC NUMBER -->
+                    <div class="form-group">
+                        <label for="field-cic" class="form-label">
+                            3. CIC Number <span class="req">*</span>
+                        </label>
+                        <input type="text" id="field-cic" inputmode="numeric" pattern="[0-9]*" placeholder="Enter your CIC Number (e.g., 1045)" class="input-control" required>
+                        <div class="helper-text">Re-submitting with the same CIC Number automatically replaces your old entry.</div>
+                        <div id="err-cic" class="error-text hidden">Please enter a valid numeric CIC Number.</div>
+                    </div>
+
+                    <!-- 4. DATE OF BIRTH + LIVE AGE CALCULATION -->
+                    <div class="form-group">
+                        <label for="field-dob" class="form-label">
+                            4. Date of Birth <span class="req">*</span>
+                        </label>
+                        <div class="grid-2 stack-mobile">
+                            <input type="date" id="field-dob" class="input-control" required>
+                            <div class="age-box" aria-live="polite">
+                                <span id="live-age-text">-- yrs</span>
+                                <span class="age-tag">Auto Age</span>
+                            </div>
+                        </div>
+                        <div class="helper-text">Select your birth date to calculate your age automatically.</div>
+                        <div id="err-dob" class="error-text hidden">Please select a valid Date of Birth (not in the future).</div>
+                    </div>
+
+                    <!-- 5. BLOOD GROUP -->
+                    <div class="form-group">
+                        <label for="field-blood" class="form-label">
+                            5. Blood Group <span class="req">*</span>
+                        </label>
+                        <div class="select-wrap">
+                            <select id="field-blood" class="select-control" required>
+                                <option value="" disabled selected>-- Select Blood Group --</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                                <option value="Not sure / I don't know">Not sure / I don't know</option>
+                            </select>
+                            <span class="select-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </div>
+                        <div id="err-blood" class="error-text hidden">Please select your blood group or "Not sure / I don't know".</div>
+                    </div>
+
+                    <!-- 6. HEIGHT (m) & 7. WEIGHT (kg) -->
+                    <div class="grid-2 stack-mobile">
+                        <div class="form-group">
+                            <label for="field-height" class="form-label">
+                                6. Height (meters) <span class="req">*</span>
+                            </label>
+                            <input type="number" id="field-height" step="0.01" min="0.5" max="260" inputmode="decimal" placeholder="e.g., 1.72" class="input-control" required>
+                            <div class="helper-text">In meters (m), e.g., 1.65</div>
+                            <div id="err-height" class="error-text hidden">Enter valid height in meters (0.50 – 2.60 m).</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="field-weight" class="form-label">
+                                7. Weight (kg) <span class="req">*</span>
+                            </label>
+                            <input type="number" id="field-weight" step="0.1" min="15" max="250" inputmode="decimal" placeholder="e.g., 62.5" class="input-control" required>
+                            <div class="helper-text">In kilograms (kg)</div>
+                            <div id="err-weight" class="error-text hidden">Enter valid weight in kg (15 – 250 kg).</div>
+                        </div>
+                    </div>
+
+                    <!-- Smart CM-to-M Converter Helper -->
+                    <div id="cm-helper-box" class="cm-helper-banner hidden">
+                        <span id="cm-helper-msg">Looks like centimeters!</span>
+                        <button type="button" id="cm-convert-btn" class="btn-convert">Convert</button>
+                    </div>
+
+                    <!-- Live BMI Badge Preview -->
+                    <div id="bmi-preview-box" class="bmi-preview hidden">
+                        <span>Calculated BMI: <strong id="bmi-preview-val">--</strong></span>
+                        <span id="bmi-preview-cat" class="bmi-cat-pill">Normal</span>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submit-btn" class="btn btn-primary" style="margin-top:6px;">
+                        Submit My Details
+                    </button>
+                </form>
+
+                <!-- Submission Confirmation Receipt Screen -->
+                <div id="submission-success-view" class="success-box hidden">
+                    <div class="success-circle">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <h2 id="success-heading" style="font-size:21px; font-weight:800; color:#0f172a;">Submitted Successfully!</h2>
+                    <p id="success-subtext" style="font-size:13.5px; color:#475569; margin-top:4px;">Your health &amp; biodata has been saved to the Darussalam data bank.</p>
+
+                    <div id="replaced-banner" class="replaced-notice hidden"></div>
+
+                    <div id="receipt-details" class="summary-receipt"></div>
+
+                    <button type="button" id="next-student-btn" class="btn btn-primary">
+                        Submit Another Response
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             VIEW 2: ADMIN-ONLY DATA BANK (PASSWORD: SILM)
+             ============================================================= -->
+        <section id="view-admin" class="hidden">
+
+            <div class="admin-top-card">
+                <div class="admin-header-row">
+                    <div>
+                        <h2 style="font-size:18px; font-weight:800;">Darussalam Student Health &amp; Biodata — Data Bank</h2>
+                        <div class="admin-badges">
+                            <span id="storage-mode-badge" class="pill-badge pill-green">Cloud &amp; Device Synced</span>
+                            <span class="pill-badge pill-blue">Admin Unlocked (SILM)</span>
+                        </div>
+                    </div>
+
+                    <div class="action-bar">
+                        <button type="button" id="btn-copy-link" class="btn btn-sm btn-slate">Copy Link</button>
+                        <button type="button" id="btn-wa-summary" class="btn btn-sm btn-emerald">WhatsApp Summary</button>
+                        <button type="button" id="btn-export-csv" class="btn btn-sm btn-blue">Export CSV</button>
+                        <button type="button" id="btn-lock-admin" class="btn btn-sm btn-rose-soft">Lock Admin</button>
+                    </div>
+                </div>
+
+                <!-- Summary Counts Across Total + B1..B6 -->
+                <div class="stats-grid">
+                    <div class="stat-box total" data-filter="ALL">
+                        <div class="stat-label">Total</div>
+                        <div id="stat-total" class="stat-num">0</div>
+                    </div>
+                    <div class="stat-box" data-filter="B1">
+                        <div class="stat-label">B1</div>
+                        <div id="stat-B1" class="stat-num">0</div>
+                    </div>
+                    <div class="stat-box" data-filter="B2">
+                        <div class="stat-label">B2</div>
+                        <div id="stat-B2" class="stat-num">0</div>
+                    </div>
+                    <div class="stat-box" data-filter="B3">
+                        <div class="stat-label">B3</div>
+                        <div id="stat-B3" class="stat-num">0</div>
+                    </div>
+                    <div class="stat-box" data-filter="B4">
+                        <div class="stat-label">B4</div>
+                        <div id="stat-B4" class="stat-num">0</div>
+                    </div>
+                    <div class="stat-box" data-filter="B5">
+                        <div class="stat-label">B5</div>
+                        <div id="stat-B5" class="stat-num">0</div>
+                    </div>
+                    <div class="stat-box" data-filter="B6">
+                        <div class="stat-label">B6</div>
+                        <div id="stat-B6" class="stat-num">0</div>
+                    </div>
+                </div>
+
+                <!-- Filter Pills & Search Input -->
+                <div class="filter-search-row">
+                    <div class="filter-pills">
+                        <button type="button" id="filter-ALL" class="filter-btn active" data-filter="ALL">All Sections</button>
+                        <button type="button" id="filter-B1" class="filter-btn" data-filter="B1">B1</button>
+                        <button type="button" id="filter-B2" class="filter-btn" data-filter="B2">B2</button>
+                        <button type="button" id="filter-B3" class="filter-btn" data-filter="B3">B3</button>
+                        <button type="button" id="filter-B4" class="filter-btn" data-filter="B4">B4</button>
+                        <button type="button" id="filter-B5" class="filter-btn" data-filter="B5">B5</button>
+                        <button type="button" id="filter-B6" class="filter-btn" data-filter="B6">B6</button>
+                    </div>
+
+                    <input type="text" id="search-input" class="search-input" placeholder="Search Name or CIC Number...">
+                </div>
+            </div>
+
+            <!-- Separate Class Sections (B1 - B6) -->
+            <div id="class-sections-container"></div>
+        </section>
+
+    </main>
+
+    <!-- =================================================================
+         ADMIN PASSWORD MODAL (PASSWORD: SILM)
+         ================================================================= -->
+    <div id="password-modal" class="modal-backdrop hidden">
+        <div class="modal-card">
+            <div class="modal-title">Admin Data Bank Access</div>
+            <p class="modal-desc">Enter the admin password to view, edit, or delete student records.</p>
+            <form id="password-form" novalidate>
+                <div class="pw-input-wrap">
+                    <input type="password" id="admin-password-input" placeholder="Enter Password" class="input-control" style="padding-right:64px;" autocomplete="off">
+                    <button type="button" id="toggle-pw-btn" class="pw-toggle-btn">Show</button>
+                </div>
+                <div id="password-error-msg" class="error-text hidden">Incorrect password. Please try again.</div>
+                <div class="modal-actions">
+                    <button type="button" id="close-pw-modal-btn" class="btn btn-sm btn-slate">Cancel</button>
+                    <button type="submit" class="btn btn-sm btn-blue">Unlock Data Bank</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- =================================================================
+         ADMIN EDIT RECORD MODAL
+         ================================================================= -->
+    <div id="edit-modal" class="modal-backdrop hidden">
+        <div class="modal-card">
+            <div class="modal-title">Edit Student Record</div>
+            <p class="modal-desc">Modify details below. Age updates automatically from DOB.</p>
+
+            <form id="edit-student-form" novalidate>
+                <input type="hidden" id="edit-record-id">
+
+                <div style="margin-bottom:12px;">
+                    <label for="edit-name" class="form-label">Name of Student</label>
+                    <input type="text" id="edit-name" class="input-control" required>
+                </div>
+
+                <div class="grid-2" style="margin-bottom:12px;">
+                    <div>
+                        <label for="edit-class" class="form-label">Class</label>
+                        <div class="select-wrap">
+                            <select id="edit-class" class="select-control" required>
+                                <option value="B1">B1</option>
+                                <option value="B2">B2</option>
+                                <option value="B3">B3</option>
+                                <option value="B4">B4</option>
+                                <option value="B5">B5</option>
+                                <option value="B6">B6</option>
+                            </select>
+                            <span class="select-arrow">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                            </span>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="edit-cic" class="form-label">CIC Number</label>
+                        <input type="text" id="edit-cic" inputmode="numeric" class="input-control" required>
+                    </div>
+                </div>
+
+                <div class="grid-2" style="margin-bottom:12px;">
+                    <div>
+                        <label for="edit-dob" class="form-label">Date of Birth</label>
+                        <input type="date" id="edit-dob" class="input-control" required>
+                    </div>
+                    <div>
+                        <label class="form-label">Auto Age</label>
+                        <div id="edit-age-preview" class="age-box" style="font-size:13px;">--</div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom:12px;">
+                    <label for="edit-blood" class="form-label">Blood Group</label>
+                    <div class="select-wrap">
+                        <select id="edit-blood" class="select-control" required>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                            <option value="Not sure / I don't know">Not sure / I don't know</option>
+                        </select>
+                        <span class="select-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div>
+                        <label for="edit-height" class="form-label">Height (m)</label>
+                        <input type="number" id="edit-height" step="0.01" min="0.5" max="260" inputmode="decimal" class="input-control" required>
+                    </div>
+                    <div>
+                        <label for="edit-weight" class="form-label">Weight (kg)</label>
+                        <input type="number" id="edit-weight" step="0.1" min="15" max="250" inputmode="decimal" class="input-control" required>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" id="close-edit-modal-btn" class="btn btn-sm btn-slate">Cancel</button>
+                    <button type="submit" id="save-edit-btn" class="btn btn-sm btn-blue">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- =================================================================
+         CUSTOM IN-APP DELETE CONFIRMATION MODAL (NEVER USES window.confirm)
+         ================================================================= -->
+    <div id="delete-modal" class="modal-backdrop hidden">
+        <div class="modal-card">
+            <div class="modal-title">Delete Student Record?</div>
+            <p id="delete-modal-desc" class="modal-desc">Are you sure you want to remove this record?</p>
+            <div class="modal-actions">
+                <button type="button" id="close-delete-modal-btn" class="btn btn-sm btn-slate">Cancel</button>
+                <button type="button" id="confirm-delete-btn" class="btn btn-sm btn-rose">Yes, Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+         FALLBACK SHARE / EXPORT MODAL (FOR RESTRICTED WEBVIEW CLIPBOARD/DOWNLOAD)
+         ================================================================= -->
+    <div id="share-fallback-modal" class="modal-backdrop hidden">
+        <div class="modal-card">
+            <div id="fallback-modal-title" class="modal-title">Copy Text</div>
+            <p id="fallback-modal-desc" class="modal-desc">Tap Select All &amp; Copy below if automatic copy is blocked by your browser.</p>
+            <textarea id="fallback-textarea" class="fallback-textarea" readonly></textarea>
+            <div class="modal-actions">
+                <button type="button" id="close-fallback-modal-btn" class="btn btn-sm btn-slate">Close</button>
+                <button type="button" id="select-copy-fallback-btn" class="btn btn-sm btn-blue">Select &amp; Copy</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <!-- =================================================================
+         APPLICATION LOGIC (FIREBASE CLOUD + LOCAL MIRROR FALLBACK)
+         ================================================================= -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, setDoc, deleteDoc, doc, onSnapshot, getDocs } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // -------------------------------------------------------------
+        // CONSTANTS & APPLICATION STATE
+        // -------------------------------------------------------------
+        const ADMIN_PASSWORD = 'SILM';
+        const CLASSES = ['B1', 'B2', 'B3', 'B4', 'B5', 'B6'];
+        const LOCAL_STORAGE_KEY = 'darussalam_biodata_v1';
+
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'darussalam-health-portal';
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let useCloudStorage = false;
+
+        // Canonical Map keyed by normalized CIC number -> guarantees zero duplicate CIC entries
+        let recordsMap = {};
+        let isAdminAuthenticated = false;
+        let activeClassFilter = 'ALL';
+        let pendingDeleteRecord = null;
+        let toastTimer = null;
+
+        try {
+            if (sessionStorage.getItem('silm_admin_unlocked') === 'true') {
+                isAdminAuthenticated = true;
+            }
+        } catch (e) {
+            // Ignore restricted sessionStorage in strict WebViews
+        }
+
+        // -------------------------------------------------------------
+        // UTILITY HELPERS
+        // -------------------------------------------------------------
+        function showToast(msg) {
+            const el = document.getElementById('toast');
+            el.textContent = msg;
+            el.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => el.classList.add('hidden'), 3200);
+        }
+
+        function escapeHTML(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function normalizeCIC(cic) {
+            return String(cic ?? '').replace(/\s+/g, '').trim();
+        }
+
+        function getDeterministicDocId(normalizedCic) {
+            return 'cic_' + normalizedCic;
+        }
+
+        function formatStudentName(rawName) {
+            return String(rawName ?? '')
+                .trim()
+                .replace(/\s+/g, ' ')
+                .split(' ')
+                .map(word => word ? word.charAt(0).toUpperCase() + word.slice(1) : '')
+                .join(' ');
+        }
+
+        function calculateAgeFromDOB(dobString) {
+            if (!dobString) return null;
+            const parts = dobString.split('-');
+            if (parts.length !== 3) return null;
+
+            const year = parseInt(parts[0], 10);
+            const month = parseInt(parts[1], 10) - 1;
+            const day = parseInt(parts[2], 10);
+
+            const birthDate = new Date(year, month, day);
+            if (isNaN(birthDate.getTime())) return null;
+
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            if (birthDate > today) return null; // Reject future dates
+
+            let years = today.getFullYear() - birthDate.getFullYear();
+            let months = today.getMonth() - birthDate.getMonth();
+            if (today.getDate() < birthDate.getDate()) {
+                months--;
+            }
+            if (months < 0) {
+                years--;
+                months += 12;
+            }
+            if (years < 0 || years > 110) return null;
+            return { years, months };
+        }
+
+        function getBMICategory(bmi) {
+            if (bmi < 18.5) return 'Underweight';
+            if (bmi < 25) return 'Normal';
+            if (bmi < 30) return 'Overweight';
+            return 'Obese';
+        }
+
+        // -------------------------------------------------------------
+        // LOCAL STORAGE MIRROR & DEDUPLICATION ENGINE
+        // -------------------------------------------------------------
+        function loadLocalRecordsMap() {
+            try {
+                const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+                if (!raw) return {};
+                const parsed = JSON.parse(raw);
+                const cleanMap = {};
+                if (Array.isArray(parsed)) {
+                    parsed.forEach(item => {
+                        const norm = normalizeCIC(item.cicNumber);
+                        if (norm) cleanMap[norm] = { ...item, cicNumber: norm, id: getDeterministicDocId(norm) };
+                    });
+                } else if (parsed && typeof parsed === 'object') {
+                    Object.keys(parsed).forEach(key => {
+                        const item = parsed[key];
+                        const norm = normalizeCIC(item?.cicNumber || key);
+                        if (norm && item) cleanMap[norm] = { ...item, cicNumber: norm, id: getDeterministicDocId(norm) };
+                    });
+                }
+                return cleanMap;
+            } catch (e) {
+                return {};
+            }
+        }
+
+        function persistLocalRecordsMap() {
+            try {
+                localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(recordsMap));
+            } catch (e) {
+                // Ignore quota/sandboxed storage errors gracefully
+            }
+        }
+
+        function getSortedRecordsArray() {
+            return Object.values(recordsMap).sort((a, b) =>
+                String(a.cicNumber).localeCompare(String(b.cicNumber), undefined, { numeric: true })
+            );
+        }
+
+        // Load cached records immediately on boot so Data Bank is never empty/slow
+        recordsMap = loadLocalRecordsMap();
+
+        // -------------------------------------------------------------
+        // FIREBASE CLOUD STORAGE INITIALIZATION (RULES 1, 2, 3)
+        // -------------------------------------------------------------
+        async function initCloudStorage() {
+            const modeBadge = document.getElementById('storage-mode-badge');
+            try {
+                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                    const firebaseConfig = JSON.parse(__firebase_config);
+                    const app = initializeApp(firebaseConfig);
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+
+                    // RULE 3: Authenticate BEFORE any Firestore reads/writes
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+
+                    currentUser = auth.currentUser;
+                    if (!currentUser) return;
+
+                    useCloudStorage = true;
+                    modeBadge.textContent = 'Cloud & Device Synced';
+
+                    // RULE 1 & RULE 2: Strict public path & simple collection listener
+                    const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'student_health_records');
+                    onSnapshot(
+                        colRef,
+                        (snapshot) => {
+                            const cloudMap = {};
+                            const duplicateDocIdsToClean = [];
+
+                            snapshot.forEach((docSnap) => {
+                                const data = docSnap.data();
+                                const norm = normalizeCIC(data.cicNumber);
+                                if (!norm) return;
+
+                                const deterministicId = getDeterministicDocId(norm);
+                                const recordObj = {
+                                    ...data,
+                                    id: deterministicId,
+                                    cicNumber: norm
+                                };
+
+                                // If an older legacy random-ID document exists alongside cic_<number>, mark it for cleanup
+                                if (docSnap.id !== deterministicId) {
+                                    duplicateDocIdsToClean.push(docSnap.id);
+                                    if (!cloudMap[norm]) {
+                                        cloudMap[norm] = recordObj;
+                                    }
+                                } else {
+                                    cloudMap[norm] = recordObj;
+                                }
+                            });
+
+                            recordsMap = cloudMap;
+                            persistLocalRecordsMap();
+                            updateStatsAndRender();
+
+                            // Clean up any legacy non-deterministic duplicate docs in background
+                            if (duplicateDocIdsToClean.length > 0 && currentUser) {
+                                duplicateDocIdsToClean.forEach(legacyId => {
+                                    deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'student_health_records', legacyId)).catch(() => {});
+                                });
+                            }
+                        },
+                        (error) => {
+                            console.warn('Cloud listener fallback to local mirror:', error);
+                            useCloudStorage = false;
+                            modeBadge.textContent = 'Device Storage Active';
+                        }
+                    );
+                } else {
+                    modeBadge.textContent = 'Device Storage Active';
+                }
+            } catch (err) {
+                console.warn('Cloud init fallback to device storage:', err);
+                useCloudStorage = false;
+                modeBadge.textContent = 'Device Storage Active';
+            }
+        }
+
+        // Remove any legacy/duplicate docs for a given CIC in Firestore + Local Map
+        async function purgeDuplicateCICInCloud(targetCIC, keepDocId = null) {
+            if (!useCloudStorage || !db || !currentUser) return;
+            try {
+                const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'student_health_records');
+                const snap = await getDocs(colRef);
+                const deletions = [];
+                snap.forEach((docSnap) => {
+                    if (keepDocId && docSnap.id === keepDocId) return;
+                    const data = docSnap.data();
+                    if (normalizeCIC(data.cicNumber) === targetCIC || docSnap.id === getDeterministicDocId(targetCIC)) {
+                        deletions.push(deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'student_health_records', docSnap.id)));
+                    }
+                });
+                if (deletions.length > 0) {
+                    await Promise.all(deletions);
+                }
+            } catch (err) {
+                console.warn('Background CIC cleanup warning:', err);
+            }
+        }
+
+        // -------------------------------------------------------------
+        // REAL-TIME FORM HELPERS (AGE, CM->M CONVERTER, LIVE BMI)
+        // -------------------------------------------------------------
+        const dobInput = document.getElementById('field-dob');
+        const heightInput = document.getElementById('field-height');
+        const weightInput = document.getElementById('field-weight');
+        const cmHelperBox = document.getElementById('cm-helper-box');
+        const cmHelperMsg = document.getElementById('cm-helper-msg');
+        const cmConvertBtn = document.getElementById('cm-convert-btn');
+        const bmiPreviewBox = document.getElementById('bmi-preview-box');
+        const bmiPreviewVal = document.getElementById('bmi-preview-val');
+        const bmiPreviewCat = document.getElementById('bmi-preview-cat');
+
+        // Restrict max date on DOB picker to today
+        const todayISO = new Date().toISOString().split('T')[0];
+        dobInput.setAttribute('max', todayISO);
+        document.getElementById('edit-dob').setAttribute('max', todayISO);
+
+        function updateLiveAge() {
+            const ageObj = calculateAgeFromDOB(dobInput.value);
+            const display = document.getElementById('live-age-text');
+            const errDob = document.getElementById('err-dob');
+            if (ageObj) {
+                display.textContent = `${ageObj.years} yrs, ${ageObj.months} mos`;
+                errDob.classList.add('hidden');
+                dobInput.classList.remove('invalid');
+            } else {
+                display.textContent = '-- yrs';
+            }
+        }
+
+        dobInput.addEventListener('input', updateLiveAge);
+        dobInput.addEventListener('change', updateLiveAge);
+
+        function updateHeightAndBMI() {
+            const h = parseFloat(heightInput.value);
+            const w = parseFloat(weightInput.value);
+
+            // Detect centimeters entry (e.g., 140 to 250)
+            if (!isNaN(h) && h >= 100 && h <= 260) {
+                const meters = (h / 100).toFixed(2);
+                cmHelperMsg.textContent = `Entered ${h} cm?`;
+                cmConvertBtn.textContent = `Convert ${h} cm → ${meters} m`;
+                cmHelperBox.classList.remove('hidden');
+            } else {
+                cmHelperBox.classList.add('hidden');
+            }
+
+            if (!isNaN(h) && h >= 0.5 && h <= 2.6 && !isNaN(w) && w >= 15 && w <= 250) {
+                const bmi = (w / (h * h)).toFixed(1);
+                bmiPreviewVal.textContent = `${bmi} kg/m²`;
+                bmiPreviewCat.textContent = getBMICategory(parseFloat(bmi));
+                bmiPreviewBox.classList.remove('hidden');
+            } else {
+                bmiPreviewBox.classList.add('hidden');
+            }
+        }
+
+        cmConvertBtn.addEventListener('click', () => {
+            const h = parseFloat(heightInput.value);
+            if (!isNaN(h) && h >= 100 && h <= 260) {
+                heightInput.value = (h / 100).toFixed(2);
+                cmHelperBox.classList.add('hidden');
+                document.getElementById('err-height').classList.add('hidden');
+                heightInput.classList.remove('invalid');
+                updateHeightAndBMI();
+                showToast(`Converted to ${heightInput.value} m`);
+            }
+        });
+
+        heightInput.addEventListener('input', updateHeightAndBMI);
+        weightInput.addEventListener('input', updateHeightAndBMI);
+
+        // -------------------------------------------------------------
+        // STUDENT ENTRY FORM SUBMISSION (WITH AUTO-REPLACE FOR SAME CIC)
+        // -------------------------------------------------------------
+        document.getElementById('student-entry-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const classEl = document.getElementById('field-class');
+            const nameEl = document.getElementById('field-name');
+            const cicEl = document.getElementById('field-cic');
+            const bloodEl = document.getElementById('field-blood');
+
+            const className = classEl.value;
+            const studentName = formatStudentName(nameEl.value);
+            const cicNumber = normalizeCIC(cicEl.value);
+            const dob = dobInput.value;
+            const bloodGroup = bloodEl.value;
+
+            // Auto-normalize height if student left centimeters (e.g., 172 -> 1.72)
+            let heightVal = parseFloat(heightInput.value);
+            if (!isNaN(heightVal) && heightVal >= 100 && heightVal <= 260) {
+                heightVal = Number((heightVal / 100).toFixed(2));
+                heightInput.value = heightVal.toFixed(2);
+                cmHelperBox.classList.add('hidden');
+            }
+
+            const weightVal = parseFloat(weightInput.value);
+
+            let isValid = true;
+
+            // Validate Class
+            if (!CLASSES.includes(className)) {
+                document.getElementById('err-class').classList.remove('hidden');
+                classEl.classList.add('invalid');
+                isValid = false;
+            } else {
+                document.getElementById('err-class').classList.add('hidden');
+                classEl.classList.remove('invalid');
+            }
+
+            // Validate Student Name
+            if (!studentName || studentName.length < 2) {
+                document.getElementById('err-name').classList.remove('hidden');
+                nameEl.classList.add('invalid');
+                isValid = false;
+            } else {
+                document.getElementById('err-name').classList.add('hidden');
+                nameEl.classList.remove('invalid');
+            }
+
+            // Validate Numeric CIC Number
+            if (!cicNumber || !/^\d+$/.test(cicNumber)) {
+                document.getElementById('err-cic').classList.remove('hidden');
+                cicEl.classList.add('invalid');
+                isValid = false;
+            } else {
+                document.getElementById('err-cic').classList.add('hidden');
+                cicEl.classList.remove('invalid');
+            }
+
+            // Validate DOB & Age
+            const ageObj = calculateAgeFromDOB(dob);
+            if (!ageObj) {
+                document.getElementById('err-dob').classList.remove('hidden');
+                dobInput.classList.add('invalid');
+                isValid = false;
+            } else {
+                document.getElementById('err-dob').classList.add('hidden');
+                dobInput.classList.remove('invalid');
+            }
+
+            // Validate Blood Group
+            if (!bloodGroup) {
+                document.getElementById('err-blood').classList.remove('hidden');
+                bloodEl.classList.add('invalid');
+                isValid = false;
+            } else {
+                document.getElementById('err-blood').classList.add('hidden');
+                bloodEl.classList.remove('invalid');
+            }
+
+            // Validate Height
+            if (isNaN(heightVal) || heightVal < 0.5 || heightVal > 2.6) {
+                document.getElementById('err-height').classList.remove('hidden');
+                heightInput.classList.add('invalid');
+                isValid = false;
+            } else {
+                document.getElementById('err-height').classList.add('hidden');
+                heightInput.classList.remove('invalid');
+            }
+
+            // Validate Weight
+            if (isNaN(weightVal) || weightVal < 15 || weightVal > 250) {
+                document.getElementById('err-weight').classList.remove('hidden');
+                weightInput.classList.add('invalid');
+                isValid = false;
+            } else {
+                document.getElementById('err-weight').classList.add('hidden');
+                weightInput.classList.remove('invalid');
+            }
+
+            if (!isValid) {
+                showToast('Please fix the highlighted fields.');
+                return;
+            }
+
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Saving...';
+
+            const deterministicId = getDeterministicDocId(cicNumber);
+            const existingRecord = recordsMap[cicNumber] || null;
+            const bmi = Number((weightVal / (heightVal * heightVal)).toFixed(1));
+
+            const recordPayload = {
+                id: deterministicId,
+                className,
+                studentName,
+                cicNumber,
+                dob,
+                ageYears: ageObj.years,
+                ageDisplay: `${ageObj.years} yrs (${ageObj.months}m)`,
+                bloodGroup,
+                heightMeters: Number(heightVal.toFixed(2)),
+                weightKg: Number(weightVal.toFixed(1)),
+                bmi,
+                submittedAt: new Date().toISOString()
+            };
+
+            try {
+                // 1. Immediately overwrite local canonical map (instantly deletes any previous record for same CIC)
+                recordsMap[cicNumber] = recordPayload;
+                persistLocalRecordsMap();
+                updateStatsAndRender();
+
+                // 2. Sync to Firestore deterministically under cic_<cicNumber> & purge any legacy duplicates
+                if (useCloudStorage && db && currentUser) {
+                    await purgeDuplicateCICInCloud(cicNumber, deterministicId);
+                    const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'student_health_records', deterministicId);
+                    await setDoc(docRef, recordPayload);
+                }
+
+                // 3. Display Receipt Screen with clear replacement indicator if CIC existed previously
+                const successHeading = document.getElementById('success-heading');
+                const successSubtext = document.getElementById('success-subtext');
+                const replacedBanner = document.getElementById('replaced-banner');
+
+                if (existingRecord) {
+                    successHeading.textContent = 'Updated & Previous Entry Replaced!';
+                    successSubtext.textContent = 'Your latest details have been saved.';
+                    replacedBanner.textContent = `Previous entry for CIC #${cicNumber} (${existingRecord.studentName}, Class ${existingRecord.className}) was automatically deleted and replaced.`;
+                    replacedBanner.classList.remove('hidden');
+                } else {
+                    successHeading.textContent = 'Submitted Successfully!';
+                    successSubtext.textContent = 'Your health & biodata has been saved to the Darussalam data bank.';
+                    replacedBanner.classList.add('hidden');
+                }
+
+                document.getElementById('receipt-details').innerHTML = `
+                    <div class="receipt-row"><span class="receipt-key">Class</span><span class="receipt-val">${escapeHTML(className)}</span></div>
+                    <div class="receipt-row"><span class="receipt-key">Name of Student</span><span class="receipt-val">${escapeHTML(studentName)}</span></div>
+                    <div class="receipt-row"><span class="receipt-key">CIC Number</span><span class="receipt-val">${escapeHTML(cicNumber)}</span></div>
+                    <div class="receipt-row"><span class="receipt-key">Date of Birth / Age</span><span class="receipt-val">${escapeHTML(dob)} (${ageObj.years} yrs)</span></div>
+                    <div class="receipt-row"><span class="receipt-key">Blood Group</span><span class="receipt-val">${escapeHTML(bloodGroup)}</span></div>
+                    <div class="receipt-row"><span class="receipt-key">Height &amp; Weight</span><span class="receipt-val">${recordPayload.heightMeters.toFixed(2)} m &bull; ${recordPayload.weightKg.toFixed(1)} kg (BMI ${bmi})</span></div>
+                `;
+
+                document.getElementById('student-entry-form').classList.add('hidden');
+                document.getElementById('submission-success-view').classList.remove('hidden');
+                showToast(existingRecord ? `CIC #${cicNumber} updated (old record removed)!` : 'Details saved successfully!');
+            } catch (err) {
+                console.error('Save error:', err);
+                showToast('Saved locally. Check connection if syncing.');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit My Details';
+            }
+        });
+
+        document.getElementById('next-student-btn').addEventListener('click', () => {
+            document.getElementById('student-entry-form').reset();
+            document.getElementById('live-age-text').textContent = '-- yrs';
+            cmHelperBox.classList.add('hidden');
+            bmiPreviewBox.classList.add('hidden');
+            document.querySelectorAll('.invalid').forEach(el => el.classList.remove('invalid'));
+            document.querySelectorAll('.error-text').forEach(el => el.classList.add('hidden'));
+            document.getElementById('submission-success-view').classList.add('hidden');
+            document.getElementById('student-entry-form').classList.remove('hidden');
+        });
+
+        // -------------------------------------------------------------
+        // ADMIN AUTHENTICATION (PASSWORD: SILM) & NAVIGATION
+        // -------------------------------------------------------------
+        function updateAdminNavUI() {
+            const lockSymbol = document.getElementById('lock-badge-symbol');
+            const totalBadge = document.getElementById('header-total-badge');
+            if (isAdminAuthenticated) {
+                lockSymbol.textContent = '🔓';
+                totalBadge.classList.remove('hidden');
+            } else {
+                lockSymbol.textContent = '🔒';
+                totalBadge.classList.add('hidden');
+            }
+        }
+
+        function openPasswordModal() {
+            const pwInput = document.getElementById('admin-password-input');
+            pwInput.value = '';
+            pwInput.type = 'password';
+            document.getElementById('toggle-pw-btn').textContent = 'Show';
+            document.getElementById('password-error-msg').classList.add('hidden');
+            document.getElementById('password-modal').classList.remove('hidden');
+            setTimeout(() => pwInput.focus(), 60);
+        }
+
+        function closePasswordModal() {
+            document.getElementById('password-modal').classList.add('hidden');
+        }
+
+        function switchView(view) {
+            if (view === 'admin' && !isAdminAuthenticated) {
+                openPasswordModal();
+                return;
+            }
+            const formView = document.getElementById('view-form');
+            const adminView = document.getElementById('view-admin');
+            const tabForm = document.getElementById('tab-form-btn');
+            const tabAdmin = document.getElementById('tab-admin-btn');
+
+            if (view === 'form') {
+                formView.classList.remove('hidden');
+                adminView.classList.add('hidden');
+                tabForm.classList.add('active');
+                tabAdmin.classList.remove('active');
+            } else {
+                formView.classList.add('hidden');
+                adminView.classList.remove('hidden');
+                tabAdmin.classList.add('active');
+                tabForm.classList.remove('active');
+                updateStatsAndRender();
+            }
+        }
+
+        document.getElementById('tab-form-btn').addEventListener('click', () => switchView('form'));
+        document.getElementById('tab-admin-btn').addEventListener('click', () => {
+            if (isAdminAuthenticated) {
+                switchView('admin');
+            } else {
+                openPasswordModal();
+            }
+        });
+
+        document.getElementById('close-pw-modal-btn').addEventListener('click', closePasswordModal);
+
+        document.getElementById('toggle-pw-btn').addEventListener('click', () => {
+            const pwInput = document.getElementById('admin-password-input');
+            const btn = document.getElementById('toggle-pw-btn');
+            if (pwInput.type === 'password') {
+                pwInput.type = 'text';
+                btn.textContent = 'Hide';
+            } else {
+                pwInput.type = 'password';
+                btn.textContent = 'Show';
+            }
+        });
+
+        document.getElementById('password-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const entered = document.getElementById('admin-password-input').value.trim();
+            if (entered.toUpperCase() === ADMIN_PASSWORD) {
+                isAdminAuthenticated = true;
+                try {
+                    sessionStorage.setItem('silm_admin_unlocked', 'true');
+                } catch (err) {}
+                closePasswordModal();
+                updateAdminNavUI();
+                switchView('admin');
+                showToast('Admin Data Bank unlocked.');
+            } else {
+                document.getElementById('password-error-msg').classList.remove('hidden');
+                document.getElementById('admin-password-input').select();
+            }
+        });
+
+        document.getElementById('btn-lock-admin').addEventListener('click', () => {
+            isAdminAuthenticated = false;
+            try {
+                sessionStorage.removeItem('silm_admin_unlocked');
+            } catch (err) {}
+            updateAdminNavUI();
+            switchView('form');
+            showToast('Admin Data Bank locked.');
+        });
+
+        // -------------------------------------------------------------
+        // DATA BANK RENDERING (SEPARATE SECTIONS FOR B1 - B6)
+        // -------------------------------------------------------------
+        function setClassFilter(filterVal) {
+            activeClassFilter = filterVal;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.filter === filterVal);
+            });
+            renderClassSections();
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => setClassFilter(btn.dataset.filter));
+        });
+
+        document.querySelectorAll('.stat-box').forEach(box => {
+            box.addEventListener('click', () => {
+                if (box.dataset.filter) setClassFilter(box.dataset.filter);
+            });
+        });
+
+        document.getElementById('search-input').addEventListener('input', renderClassSections);
+
+        function updateStatsAndRender() {
+            const allRecords = getSortedRecordsArray();
+            document.getElementById('header-total-badge').textContent = allRecords.length;
+            document.getElementById('stat-total').textContent = allRecords.length;
+
+            CLASSES.forEach(cls => {
+                const count = allRecords.filter(s => s.className === cls).length;
+                const el = document.getElementById('stat-' + cls);
+                if (el) el.textContent = count;
+            });
+
+            if (isAdminAuthenticated) {
+                renderClassSections();
+            }
+        }
+
+        function renderClassSections() {
+            const container = document.getElementById('class-sections-container');
+            const allRecords = getSortedRecordsArray();
+            const searchQuery = (document.getElementById('search-input').value || '').trim().toLowerCase();
+            const classesToShow = activeClassFilter === 'ALL' ? CLASSES : [activeClassFilter];
+
+            container.innerHTML = classesToShow.map(cls => {
+                const records = allRecords.filter(st => {
+                    if (st.className !== cls) return false;
+                    if (!searchQuery) return true;
+                    return String(st.cicNumber).toLowerCase().includes(searchQuery) ||
+                           String(st.studentName || '').toLowerCase().includes(searchQuery) ||
+                           String(st.bloodGroup).toLowerCase().includes(searchQuery);
+                });
+
+                const bodyHtml = records.length === 0
+                    ? `<div class="empty-section">No records in Class ${cls}${searchQuery ? ' matching "' + escapeHTML(searchQuery) + '"' : ''}.</div>`
+                    : `<div class="table-scroll">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>CIC No</th>
+                                    <th>Name of Student</th>
+                                    <th>DOB</th>
+                                    <th>Age</th>
+                                    <th>Blood Group</th>
+                                    <th>Height</th>
+                                    <th>Weight</th>
+                                    <th>BMI</th>
+                                    <th style="text-align:right;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${records.map(st => {
+                                    const isUnknownBlood = String(st.bloodGroup).toLowerCase().includes('not sure');
+                                    return `
+                                    <tr>
+                                        <td style="font-weight:800;">${escapeHTML(st.cicNumber)}</td>
+                                        <td style="font-weight:700;">${escapeHTML(st.studentName || '—')}</td>
+                                        <td>${escapeHTML(st.dob)}</td>
+                                        <td style="font-weight:700;">${escapeHTML(st.ageDisplay || (st.ageYears + ' yrs'))}</td>
+                                        <td><span class="blood-tag ${isUnknownBlood ? 'unknown' : ''}">${escapeHTML(st.bloodGroup)}</span></td>
+                                        <td style="font-weight:700;">${Number(st.heightMeters).toFixed(2)} m</td>
+                                        <td style="font-weight:700;">${Number(st.weightKg).toFixed(1)} kg</td>
+                                        <td style="font-weight:600; color:#475569;">${st.bmi ?? '--'}</td>
+                                        <td style="text-align:right;">
+                                            <div class="row-actions">
+                                                <button type="button" class="icon-btn edit" data-action="edit" data-cic="${escapeHTML(st.cicNumber)}">Edit</button>
+                                                <button type="button" class="icon-btn del" data-action="delete" data-cic="${escapeHTML(st.cicNumber)}">Delete</button>
+                                            </div>
+                                        </td>
+                                    </tr>`;
+                                }).join('')}
+                            </tbody>
+                        </table>
+                    </div>`;
+
+                return `
+                <div class="class-section-card">
+                    <div class="class-section-head">
+                        <div class="class-title-wrap">
+                            <span class="class-dot"></span>
+                            <h3 class="class-title">Class ${cls}</h3>
+                            <span class="class-count-badge">${records.length} ${records.length === 1 ? 'Student' : 'Students'}</span>
+                        </div>
+                        <span style="font-size:11px; font-weight:700; color:#64748b;">SECTION ${cls}</span>
+                    </div>
+                    ${bodyHtml}
+                </div>`;
+            }).join('');
+        }
+
+        // Event delegation for Edit and Delete buttons inside Data Bank tables
+        document.getElementById('class-sections-container').addEventListener('click', (e) => {
+            const btn = e.target.closest('button[data-action]');
+            if (!btn) return;
+            if (!isAdminAuthenticated) {
+                openPasswordModal();
+                return;
+            }
+            const action = btn.dataset.action;
+            const cic = btn.dataset.cic;
+            const record = recordsMap[cic];
+            if (!record) return;
+
+            if (action === 'edit') {
+                openEditModal(record);
+            } else if (action === 'delete') {
+                openDeleteModal(record);
+            }
+        });
+
+        // -------------------------------------------------------------
+        // CUSTOM IN-APP EDIT MODAL
+        // -------------------------------------------------------------
+        const editDobInput = document.getElementById('edit-dob');
+
+        function openEditModal(rec) {
+            document.getElementById('edit-record-id').value = rec.cicNumber;
+            document.getElementById('edit-name').value = rec.studentName || '';
+            document.getElementById('edit-class').value = rec.className;
+            document.getElementById('edit-cic').value = rec.cicNumber;
+            document.getElementById('edit-dob').value = rec.dob;
+            document.getElementById('edit-blood').value = rec.bloodGroup;
+            document.getElementById('edit-height').value = rec.heightMeters;
+            document.getElementById('edit-weight').value = rec.weightKg;
+
+            const ageObj = calculateAgeFromDOB(rec.dob);
+            document.getElementById('edit-age-preview').textContent = ageObj ? `${ageObj.years} yrs, ${ageObj.months} mos` : '--';
+            document.getElementById('edit-modal').classList.remove('hidden');
+        }
+
+        function closeEditModal() {
+            document.getElementById('edit-modal').classList.add('hidden');
+        }
+
+        document.getElementById('close-edit-modal-btn').addEventListener('click', closeEditModal);
+
+        editDobInput.addEventListener('input', () => {
+            const ageObj = calculateAgeFromDOB(editDobInput.value);
+            document.getElementById('edit-age-preview').textContent = ageObj ? `${ageObj.years} yrs, ${ageObj.months} mos` : 'Invalid';
+        });
+
+        document.getElementById('edit-student-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!isAdminAuthenticated) return;
+
+            const originalCic = normalizeCIC(document.getElementById('edit-record-id').value);
+            const studentName = formatStudentName(document.getElementById('edit-name').value);
+            const className = document.getElementById('edit-class').value;
+            const newCic = normalizeCIC(document.getElementById('edit-cic').value);
+            const dob = editDobInput.value;
+            const bloodGroup = document.getElementById('edit-blood').value;
+
+            let heightVal = parseFloat(document.getElementById('edit-height').value);
+            if (!isNaN(heightVal) && heightVal >= 100 && heightVal <= 260) {
+                heightVal = Number((heightVal / 100).toFixed(2));
+            }
+            const weightVal = parseFloat(document.getElementById('edit-weight').value);
+
+            const ageObj = calculateAgeFromDOB(dob);
+            if (!studentName || !CLASSES.includes(className) || !newCic || !/^\d+$/.test(newCic) || !ageObj || !bloodGroup || isNaN(heightVal) || heightVal < 0.5 || heightVal > 2.6 || isNaN(weightVal) || weightVal < 15 || weightVal > 250) {
+                showToast('Please enter valid details for all fields.');
+                return;
+            }
+
+            const newDocId = getDeterministicDocId(newCic);
+            const updatedRecord = {
+                id: newDocId,
+                className,
+                studentName,
+                cicNumber: newCic,
+                dob,
+                ageYears: ageObj.years,
+                ageDisplay: `${ageObj.years} yrs (${ageObj.months}m)`,
+                bloodGroup,
+                heightMeters: Number(heightVal.toFixed(2)),
+                weightKg: Number(weightVal.toFixed(1)),
+                bmi: Number((weightVal / (heightVal * heightVal)).toFixed(1)),
+                updatedAt: new Date().toISOString()
+            };
+
+            try {
+                // If CIC changed, remove old CIC entry from local map & Firestore
+                if (originalCic && originalCic !== newCic) {
+                    delete recordsMap[originalCic];
+                }
+                recordsMap[newCic] = updatedRecord;
+                persistLocalRecordsMap();
+                updateStatsAndRender();
+                closeEditModal();
+
+                if (useCloudStorage && db && currentUser) {
+                    if (originalCic && originalCic !== newCic) {
+                        await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'student_health_records', getDeterministicDocId(originalCic))).catch(() => {});
+                    }
+                    await purgeDuplicateCICInCloud(newCic, newDocId);
+                    await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'student_health_records', newDocId), updatedRecord);
+                }
+
+                showToast('Student record updated!');
+            } catch (err) {
+                console.error('Edit update error:', err);
+                showToast('Updated locally.');
+            }
+        });
+
+        // -------------------------------------------------------------
+        // CUSTOM IN-APP DELETE CONFIRMATION MODAL (NEVER USES window.confirm)
+        // -------------------------------------------------------------
+        function openDeleteModal(rec) {
+            pendingDeleteRecord = rec;
+            document.getElementById('delete-modal-desc').textContent =
+                `Remove CIC #${rec.cicNumber} (${rec.studentName}) from Class ${rec.className}? This action cannot be undone.`;
+            document.getElementById('delete-modal').classList.remove('hidden');
+        }
+
+        function closeDeleteModal() {
+            pendingDeleteRecord = null;
+            document.getElementById('delete-modal').classList.add('hidden');
+        }
+
+        document.getElementById('close-delete-modal-btn').addEventListener('click', closeDeleteModal);
+
+        document.getElementById('confirm-delete-btn').addEventListener('click', async () => {
+            if (!pendingDeleteRecord || !isAdminAuthenticated) return;
+            const targetCic = normalizeCIC(pendingDeleteRecord.cicNumber);
+            const targetDocId = getDeterministicDocId(targetCic);
+            closeDeleteModal();
+
+            try {
+                delete recordsMap[targetCic];
+                persistLocalRecordsMap();
+                updateStatsAndRender();
+
+                if (useCloudStorage && db && currentUser) {
+                    await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'student_health_records', targetDocId));
+                    await purgeDuplicateCICInCloud(targetCic);
+                }
+
+                showToast(`Deleted CIC #${targetCic}.`);
+            } catch (err) {
+                console.error('Delete error:', err);
+                showToast('Deleted from device.');
+            }
+        });
+
+        // -------------------------------------------------------------
+        // EXPORT CSV, COPY LINK & WHATSAPP SUMMARY (WITH WEBVIEW FALLBACKS)
+        // -------------------------------------------------------------
+        function openShareFallbackModal(title, desc, textContent) {
+            document.getElementById('fallback-modal-title').textContent = title;
+            document.getElementById('fallback-modal-desc').textContent = desc;
+            const ta = document.getElementById('fallback-textarea');
+            ta.value = textContent;
+            document.getElementById('share-fallback-modal').classList.remove('hidden');
+            setTimeout(() => {
+                ta.focus();
+                ta.select();
+            }, 60);
+        }
+
+        document.getElementById('close-fallback-modal-btn').addEventListener('click', () => {
+            document.getElementById('share-fallback-modal').classList.add('hidden');
+        });
+
+        document.getElementById('select-copy-fallback-btn').addEventListener('click', () => {
+            const ta = document.getElementById('fallback-textarea');
+            ta.focus();
+            ta.select();
+            try {
+                document.execCommand('copy');
+                showToast('Copied to clipboard!');
+            } catch (e) {
+                showToast('Long-press the selected text and tap Copy.');
+            }
+        });
+
+        function copyWithFallback(text, successMsg, fallbackTitle) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.top = '0';
+            ta.style.left = '-9999px';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            let copied = false;
+            try {
+                copied = document.execCommand('copy');
+            } catch (e) {
+                copied = false;
+            }
+            document.body.removeChild(ta);
+
+            if (copied) {
+                showToast(successMsg);
+            } else {
+                openShareFallbackModal(fallbackTitle, 'Tap "Select & Copy" below to copy this text:', text);
+            }
+        }
+
+        document.getElementById('btn-copy-link').addEventListener('click', () => {
+            copyWithFallback(window.location.href, 'Form link copied! Paste in WhatsApp.', 'Share Form Link');
+        });
+
+        document.getElementById('btn-wa-summary').addEventListener('click', () => {
+            const allRecords = getSortedRecordsArray();
+            if (allRecords.length === 0) {
+                showToast('No student records to summarize yet.');
+                return;
+            }
+            const lines = [
+                `*DARUSSALAM STUDENT HEALTH & BIODATA*`,
+                `Total Students: ${allRecords.length}`,
+                ``
+            ];
+            CLASSES.forEach(cls => {
+                const list = allRecords.filter(s => s.className === cls);
+                lines.push(`*--- CLASS ${cls} (${list.length}) ---*`);
+                if (list.length === 0) {
+                    lines.push(`No entries yet.`);
+                } else {
+                    list.forEach((s, idx) => {
+                        lines.push(`${idx + 1}. CIC: ${s.cicNumber} | ${s.studentName} | Age: ${s.ageYears}y | Blood: ${s.bloodGroup} | Ht: ${Number(s.heightMeters).toFixed(2)}m | Wt: ${Number(s.weightKg).toFixed(1)}kg`);
+                    });
+                }
+                lines.push(``);
+            });
+            copyWithFallback(lines.join('\n'), 'WhatsApp summary copied!', 'WhatsApp Summary');
+        });
+
+        document.getElementById('btn-export-csv').addEventListener('click', () => {
+            const allRecords = getSortedRecordsArray();
+            if (allRecords.length === 0) {
+                showToast('No records to export yet.');
+                return;
+            }
+            const headers = ['Class', 'CIC Number', 'Name of Student', 'Date of Birth', 'Age (Years)', 'Blood Group', 'Height (m)', 'Weight (kg)', 'BMI'];
+            const rows = [headers.join(',')];
+
+            CLASSES.forEach(cls => {
+                allRecords.filter(s => s.className === cls).forEach(s => {
+                    rows.push([
+                        `"${s.className}"`,
+                        `"${s.cicNumber}"`,
+                        `"${(s.studentName || '').replace(/"/g, '""')}"`,
+                        `"${s.dob}"`,
+                        s.ageYears,
+                        `"${s.bloodGroup}"`,
+                        Number(s.heightMeters).toFixed(2),
+                        Number(s.weightKg).toFixed(1),
+                        s.bmi ?? ''
+                    ].join(','));
+                });
+            });
+
+            const csvString = rows.join('\n');
+            try {
+                const blob = new Blob([csvString], { type: 'text/csv;charset=utf-8;' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Darussalam_Student_Health_Biodata_${new Date().toISOString().split('T')[0]}.csv`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+                showToast('CSV file downloaded!');
+            } catch (err) {
+                openShareFallbackModal('CSV Data Export', 'Your browser blocked direct file download. Copy the CSV data below:', csvString);
+            }
+        });
+
+        // -------------------------------------------------------------
+        // BOOT APPLICATION
+        // -------------------------------------------------------------
+        updateAdminNavUI();
+        updateStatsAndRender();
+        initCloudStorage();
+    </script>
+</body>
+</html>
